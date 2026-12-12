@@ -4,7 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Search | My Music</title>
-    <link href="https://fonts.googleapis.com/css2?family=Tilt+Neon&display=swap"rel="stylesheet"/>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tilt+Neon&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
     <link rel="stylesheet" href="scss/style.css" />
     <script src="js/main.js" defer></script>
   </head>
@@ -20,6 +27,39 @@
       </nav>
     </header>
 
-    <main></main>
+    <main>
+      <h1>Search</h1>
+
+      <form class="search-form" role="search">
+        <label for="search-input" class="visually-hidden">
+          Search for songs or artists
+        </label>
+        <i class="ph-fill ph-magnifying-glass search-form__icon" aria-hidden="true"></i>
+        <input
+          type="search"
+          id="search-input"
+          class="search-form__input"
+          placeholder="Song, artist or describe the vibe"
+        />
+      </form>
+
+      <section>
+        <h2>Browse by mood</h2>
+        <ul class="chip-list">
+          <li><button class="chip" aria-pressed="false">Chill</button></li>
+          <li><button class="chip" aria-pressed="false">Happy</button></li>
+          <li><button class="chip" aria-pressed="false">Sad</button></li>
+          <li><button class="chip" aria-pressed="false">Party</button></li>
+          <li><button class="chip" aria-pressed="false">Focus</button></li>
+          <li><button class="chip" aria-pressed="false">Night drive</button></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Results</h2>
+        <p class="empty-state">Type a song or an artist to start searching.</p>
+        <ul class="song-list"></ul>
+      </section>
+    </main>
   </body>
 </html>

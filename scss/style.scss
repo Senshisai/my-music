@@ -2,8 +2,10 @@
 
 @use 'components/header';
 @use 'components/button';
+@use 'components/chip';
+@use 'components/search-form';
 @use 'components/song-card';
-
+@use 'components/playlist-card';
 
 @use 'pages/home';
 @use 'pages/search';

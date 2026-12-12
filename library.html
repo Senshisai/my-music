@@ -4,7 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Library | My Music</title>
-    <link href="https://fonts.googleapis.com/css2?family=Tilt+Neon&display=swap"rel="stylesheet"/>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tilt+Neon&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
     <link rel="stylesheet" href="scss/style.css" />
     <script src="js/main.js" defer></script>
   </head>
@@ -20,6 +27,65 @@
       </nav>
     </header>
 
-    <main></main>
+    <main>
+      <h1>My Music</h1>
+
+      <ul class="chip-list">
+        <li><button class="chip" aria-pressed="true">All</button></li>
+        <li><button class="chip" aria-pressed="false">Playlists</button></li>
+        <li><button class="chip" aria-pressed="false">Songs</button></li>
+      </ul>
+
+      <section>
+        <h2>Playlists</h2>
+        <ul class="playlist-grid">
+          <li class="playlist-card">
+            <div class="playlist-card__cover">
+              <i class="ph-fill ph-heart" aria-hidden="true"></i>
+            </div>
+            <p class="playlist-card__title">Favorites</p>
+            <p class="playlist-card__count">24 songs</p>
+          </li>
+          <li class="playlist-card">
+            <div class="playlist-card__cover">
+              <i class="ph-fill ph-playlist" aria-hidden="true"></i>
+            </div>
+            <p class="playlist-card__title">Night drive</p>
+            <p class="playlist-card__count">12 songs</p>
+          </li>
+          <li class="playlist-card">
+            <div class="playlist-card__cover">
+              <i class="ph-fill ph-playlist" aria-hidden="true"></i>
+            </div>
+            <p class="playlist-card__title">Study focus</p>
+            <p class="playlist-card__count">18 songs</p>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Saved songs</h2>
+        <ul class="song-list">
+          <li class="song-card">
+            <div class="song-card__icon">
+              <i class="ph-fill ph-cassette-tape" aria-hidden="true"></i>
+            </div>
+            <div class="song-card__info">
+              <p class="song-card__title">Dancing Queen</p>
+              <p class="song-card__artist">ABBA</p>
+            </div>
+          </li>
+          <li class="song-card">
+            <div class="song-card__icon">
+              <i class="ph-fill ph-cassette-tape" aria-hidden="true"></i>
+            </div>
+            <div class="song-card__info">
+              <p class="song-card__title">Blinding Lights</p>
+              <p class="song-card__artist">The Weeknd</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
   </body>
 </html>
