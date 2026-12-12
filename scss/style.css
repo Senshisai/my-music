@@ -1,1 +1,46 @@
-/*# sourceMappingURL=style.css.map */
+:root {
+  --color-bg: #170e1a;
+  --color-surface: #241827;
+  --color-primary: #ca73de;
+  --color-primary-light: #e5b0f2;
+  --color-on-primary: #120a14;
+  --color-text: #fbf3f7;
+  --color-text-muted: #b9a5bd;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: system-ui, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--color-surface);
+}
+header nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+header nav a {
+  color: var(--color-text-muted);
+  text-decoration: none;
+}
+header nav a:hover {
+  color: var(--color-text);
+}
+
+.logo {
+  font-family: "Tilt Neon", sans-serif;
+  font-size: 2.5rem;
+  color: var(--color-primary-light);
+  text-decoration: none;
+  text-shadow: 0 0 6px var(--color-primary), 0 0 16px var(--color-primary);
+}/*# sourceMappingURL=style.css.map */

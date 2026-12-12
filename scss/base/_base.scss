@@ -1,0 +1,16 @@
+:root {
+  --color-bg: #170e1a;
+  --color-surface: #241827;
+  --color-primary: #ca73de;
+  --color-primary-light: #e5b0f2;
+  --color-on-primary: #120a14;
+  --color-text: #fbf3f7;
+  --color-text-muted: #b9a5bd;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: system-ui, sans-serif;
+}
