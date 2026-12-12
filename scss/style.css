@@ -6,6 +6,7 @@
   --color-on-primary: #120a14;
   --color-text: #fbf3f7;
   --color-text-muted: #b9a5bd;
+  --color-heading: #e6d3ec;
 }
 
 body {
@@ -13,6 +14,26 @@ body {
   background-color: var(--color-bg);
   color: var(--color-text);
   font-family: system-ui, sans-serif;
+}
+
+main {
+  padding: 2rem 1.5rem;
+}
+
+h1,
+h2 {
+  color: var(--color-heading);
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin: 0 0 1.5rem;
+}
+
+h2 {
+  font-size: 1.125rem;
+  margin: 0 0 1rem;
 }
 
 header {
@@ -46,4 +67,64 @@ header nav a:hover {
   color: var(--color-primary-light);
   text-decoration: none;
   text-shadow: 0 0 6px var(--color-primary), 0 0 16px var(--color-primary);
-}/*# sourceMappingURL=style.css.map */
+}
+
+.button {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  border: none;
+  border-radius: 999px;
+  padding: 0.45rem 1.1rem;
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.button:hover {
+  background-color: var(--color-primary-light);
+}
+.button:focus-visible {
+  outline: 2px solid var(--color-primary-light);
+  outline-offset: 2px;
+}
+
+.song-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.song-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background-color: var(--color-surface);
+  border-radius: 1rem;
+}
+.song-card__icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.875rem;
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+}
+.song-card__info {
+  flex: 1;
+}
+.song-card__title, .song-card__artist {
+  margin: 0;
+}
+.song-card__artist {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+/*# sourceMappingURL=style.css.map */

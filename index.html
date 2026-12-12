@@ -8,6 +8,10 @@
       href="https://fonts.googleapis.com/css2?family=Tilt+Neon&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
     <link rel="stylesheet" href="scss/style.css" />
     <script src="js/main.js" defer></script>
   </head>
@@ -23,6 +27,24 @@
       </nav>
     </header>
 
-    <main></main>
+    <main>
+      <h1>Welcome to My Music</h1>
+
+      <section>
+        <h2>Recently added</h2>
+        <ul class="song-list">
+          <li class="song-card">
+            <div class="song-card__icon">
+              <i class="ph-fill ph-cassette-tape" aria-hidden="true"></i>
+            </div>
+            <div class="song-card__info">
+              <p class="song-card__title">Song title</p>
+              <p class="song-card__artist">Artist name</p>
+            </div>
+            <button class="button">Save</button>
+          </li>
+        </ul>
+      </section>
+    </main>
   </body>
 </html>

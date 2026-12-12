@@ -6,6 +6,7 @@
   --color-on-primary: #120a14;
   --color-text: #fbf3f7;
   --color-text-muted: #b9a5bd;
+  --color-heading: #e6d3ec;
 }
 
 body {
@@ -13,4 +14,24 @@ body {
   background-color: var(--color-bg);
   color: var(--color-text);
   font-family: system-ui, sans-serif;
+}
+
+main {
+  padding: 2rem 1.5rem;
+}
+
+h1,
+h2 {
+  color: var(--color-heading);
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin: 0 0 1.5rem;
+}
+
+h2 {
+  font-size: 1.125rem;
+  margin: 0 0 1rem;
 }
