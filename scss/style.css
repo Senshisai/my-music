@@ -33,6 +33,9 @@ header nav a {
   color: var(--color-text-muted);
   text-decoration: none;
 }
+header nav a[aria-current=page] {
+  color: var(--color-primary-light);
+}
 header nav a:hover {
   color: var(--color-text);
 }

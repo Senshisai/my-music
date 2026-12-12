@@ -17,6 +17,10 @@ header {
     color: var(--color-text-muted);
     text-decoration: none;
   }
+  
+nav a[aria-current="page"] {
+  color: var(--color-primary-light);
+}
 
   nav a:hover {
     color: var(--color-text);
